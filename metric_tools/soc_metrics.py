@@ -2,7 +2,7 @@ import os
 import cv2
 from tqdm import tqdm
 try:
-    import metrics as M
+    import PDFNet.metric_tools.metrics as M
 except:
     from .metrics import metrics as M
 from joblib import Parallel, delayed

@@ -2,7 +2,7 @@ from torch import optim as optim
 import torch
 from torch.autograd import Variable
 import numpy as np
-from metric_tools.F1torch import f1score_torch
+from PDFNet.metric_tools.F1torch import f1score_torch
 import torch.nn.functional as F
 import torch.nn as nn
 import os
