@@ -7,3 +7,5 @@ logs/
 runs/
 DAM_V2/
 !DAM_V2/compute_depth_maps.py
+# Local checkpoints (backed up to S3 backup/)
+weights/
